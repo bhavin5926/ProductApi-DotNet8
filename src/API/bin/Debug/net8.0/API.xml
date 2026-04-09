@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>API</name>
+    </assembly>
+    <members>
+        <member name="M:API.Controllers.AuthController.Register(Application.DTOs.RegisterDto)">
+            <summary>
+            Register a new user
+            </summary>
+            <param name="registerDto">Registration data</param>
+            <returns>Authentication response with tokens</returns>
+        </member>
+        <member name="M:API.Controllers.AuthController.Login(Application.DTOs.LoginDto)">
+            <summary>
+            Login with username and password
+            </summary>
+            <param name="loginDto">Login credentials</param>
+            <returns>Authentication response with tokens</returns>
+        </member>
+        <member name="M:API.Controllers.AuthController.RefreshToken(Application.DTOs.RefreshTokenDto)">
+            <summary>
+            Refresh access token using refresh token
+            </summary>
+            <param name="refreshTokenDto">Refresh token data</param>
+            <returns>New authentication response with tokens</returns>
+        </member>
+        <member name="M:API.Controllers.AuthController.RevokeToken">
+            <summary>
+            Revoke refresh token for current user
+            </summary>
+            <returns>Success status</returns>
+        </member>
+        <member name="M:API.Controllers.ProductsController.GetAllProducts(System.Int32,System.Int32)">
+            <summary>
+            Get all products with pagination
+            </summary>
+            <param name="pageNumber">Page number (default: 1)</param>
+            <param name="pageSize">Page size (default: 10)</param>
+            <returns>Paginated list of products</returns>
+        </member>
+        <member name="M:API.Controllers.ProductsController.GetProductById(System.Int32)">
+            <summary>
+            Get a product by ID
+            </summary>
+            <param name="id">Product ID</param>
+            <returns>Product details</returns>
+        </member>
+        <member name="M:API.Controllers.ProductsController.CreateProduct(Application.DTOs.CreateProductDto)">
+            <summary>
+            Create a new product
+            </summary>
+            <param name="createProductDto">Product data</param>
+            <returns>Created product</returns>
+        </member>
+        <member name="M:API.Controllers.ProductsController.UpdateProduct(System.Int32,Application.DTOs.UpdateProductDto)">
+            <summary>
+            Update an existing product
+            </summary>
+            <param name="id">Product ID</param>
+            <param name="updateProductDto">Updated product data</param>
+            <returns>Updated product</returns>
+        </member>
+        <member name="M:API.Controllers.ProductsController.DeleteProduct(System.Int32)">
+            <summary>
+            Delete a product
+            </summary>
+            <param name="id">Product ID</param>
+            <returns>Success status</returns>
+        </member>
+        <member name="M:API.Controllers.ProductsController.GetProductItems(System.Int32)">
+            <summary>
+            Get all items for a specific product
+            </summary>
+            <param name="id">Product ID</param>
+            <returns>List of items</returns>
+        </member>
+    </members>
+</doc>
